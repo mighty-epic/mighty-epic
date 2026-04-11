@@ -1,6 +1,6 @@
 # Eitan Divone
 
-I build AI systems and applied machine learning projects with an emphasis on architecture, execution, and technical rigor.
+I build AI systems and applied machine learning projects with an emphasis on architecture, execution, and technical rigor. I work primarily in Python and tool-driven AI systems.
 
 High school student graduating in 2026. Participant in Magshimim, a three-year advanced program in programming, data science, and machine learning.
 
