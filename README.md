@@ -19,7 +19,7 @@ I am a high school student graduating in 2026 and a participant in Magshimim, a 
 
 ## Featured Projects
 
-### [EmploAI](https://github.com/mighty-epic/emploai)
+### [EmploAI](https://emploai.kraitos.app/)
 
 EmploAI is an agentic computer-control system designed to execute real tasks on a live machine rather than only generate text. It receives tasks remotely, reasons over the current state of the environment, selects tools, executes actions, observes the results, and continues until the task is completed or requires intervention.
 
